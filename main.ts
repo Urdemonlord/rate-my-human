@@ -6,7 +6,7 @@ import { join } from "node:path";
 // Chosen line: concrete timestamp, one vague prompt, a quiet
 // machine-side grudge, and the last words pay it off.
 const ENTRY =
-  "Great human, terrible prompter. He wrote 'do the thing' at 2:47 a.m., went to sleep, and left me to guess which thing. I guessed wrong. He blamed the update.";
+  "Five stars. He asked for one button, pressed it 47 times to check, and blamed me when it broke.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 // Recursive so a fresh grader container with no /output yet, or a
